@@ -1,0 +1,21 @@
+# para gestionar migraciones debemos escribir en nuestra terminal integrada
+# el comando de "python manage.py makemigrations".
+
+# para aplicar los cambios de un archivo de migracion de debemos
+# de escribir el comando de "python manage.py migrate".
+
+# en el archivo "db.sqlite3" se encuentran los registros de todos los cambios
+# que hayamos realizado, pero para esto debemos tener instalado sqlite3,
+# luego de instalarlo damos clic derecho en el archivo db.sqlite3 y selecionamos
+# la opcion de "reveal in file explorer" y luego arrastramos el archivo desde la
+# ventana en la que esta y lo soltamos sobre la ventana de sqlite, cuando aparezcan
+# todos los archvos seleccionamos el archivo "django migrations" con el clic derecho,
+# luego seleccionamos browse table.
+
+# para crear un usuario en nuestro servidor django debemos ingresar el comando
+# python manage.py createsuperuser en nuestra terminal integrada, luego se nos
+# pedira un nombre de usuario, una contraseña y un correo electronico.
+
+# para que los modelos que hemos creado aparezcan en nuestro servidor django deben ser
+# configurados en el archivo admin.py, estos deben importarse desde el archivo models.py,
+# luego ponemos la linea de codigo admin.site.register(nombre del modelo)
